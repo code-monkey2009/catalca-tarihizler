@@ -1,0 +1,298 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#9f4f2b" />
+  <title>Çatalca'nın Tarihi İzleri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero" id="anasayfa">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">CTC</span>
+          <div>
+            <p>Tarihi Rota</p>
+            <h1>Çatalca'nın Tarihi İzleri</h1>
+          </div>
+        </div>
+        <div class="nav-links">
+          <a href="#mekanlar">Mekânlar</a>
+          <a href="#rota">Rota</a>
+          <a href="#onerilen-durak">Önerilen Durak</a>
+          <a href="#oneriler">Öneriler</a>
+          <a href="#alintilar">Alıntılar</a>
+          <a href="#harita">Harita</a>
+          <a href="#zaman-cizelgesi">Zaman Çizelgesi</a>
+          <a href="#hikayeler">Yerel Hikâyeler</a>
+          <a href="#yarisma">Yarışma</a>
+          <a href="#galeri">Galeri</a>
+          <a href="#ulasim">Ulaşım</a>
+        </div>
+      </nav>
+
+      <section class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Dijital gezi rehberi</p>
+          <h2>Çatalca'nın tarihini daha düzenli, daha canlı ve daha anlaşılır anlatan bir web deneyimi</h2>
+          <p class="hero-text">
+            Bu site; Çatalca'daki tarihi mekânları tanıtmak, ziyaretçiyi konuma yönlendirmek
+            ve içerikleri sesli okutmak için hazırlandı.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-btn" id="readIntroButton">Tanıtımı Sesli Oku</button>
+            <button class="ghost-btn" id="stopAudioButton">Sesi Durdur</button>
+            <a class="ghost-btn" href="#mekanlar">Mekânları İncele</a>
+          </div>
+          <p class="voice-note">Tarayıcı destekliyorsa en uygun Türkçe sistem sesi otomatik seçilir.</p>
+          <div class="mini-stats">
+            <article>
+              <strong>6</strong>
+              <span>Özel keşif bölümü</span>
+            </article>
+            <article>
+              <strong>1</strong>
+              <span>Sesli rehber deneyimi</span>
+            </article>
+            <article>
+              <strong>100%</strong>
+              <span>Değiştirilebilir içerik</span>
+            </article>
+            <article>
+              <strong id="favoriteCount">0</strong>
+              <span>Favori mekân</span>
+            </article>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <p class="panel-title">Bu sitede neler var?</p>
+          <ul class="panel-list">
+            <li>Harita üzerinde keşif</li>
+            <li>Zaman çizelgesi</li>
+            <li>Yerel hikâyeler için güvenli alan</li>
+            <li>Mini bilgi yarışması</li>
+            <li>Günün önerilen durağı</li>
+          </ul>
+          <div class="mini-featured" id="featuredMini"></div>
+          <div class="note-card">
+            <span>Yayın Notu</span>
+            <p>Yerel hikâyeler alanı, efsane ve sözlü anlatıları açık etiketiyle gösterir; tarihî bilgi ile halk anlatısı birbirine karıştırılmaz.</p>
+          </div>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <section class="section spotlight-section" id="onerilen-durak">
+        <div class="section-heading">
+          <p class="eyebrow">Günün önerisi</p>
+          <h2>Bugünün önerilen durağı</h2>
+          <p>Her gün farklı bir mekânı öne çıkaran kısa bir vitrin alanı...</p>
+        </div>
+        <div class="spotlight-card" id="featuredSpotCard"></div>
+      </section>
+
+      <section class="section suggestions-section" id="oneriler">
+        <div class="section-heading">
+          <p class="eyebrow">Öneriler</p>
+          <h2>Ziyaret öncesi hızlı rehber</h2>
+          <p>Geziye başlamadan önce bakılması en faydalı üç kısa not burada toplandı.</p>
+        </div>
+        <div class="suggestion-grid">
+          <article class="suggestion-card">
+            <h3>En uygun saat</h3>
+            <p>Sabah ve öğleden sonra arası, hem gezmek hem de fotoğraf çekmek için genellikle daha uygundur.</p>
+          </article>
+          <article class="suggestion-card">
+            <h3>Dikkat edilmesi gerekenler</h3>
+            <p>İbadet saatleri, restorasyon alanları, kaygan zeminler ve sessizlik gereken bölümler önceden kontrol edilmelidir.</p>
+          </article>
+          <article class="suggestion-card">
+            <h3>Yanına al</h3>
+            <p>Su, rahat ayakkabı, telefon şarjı ve kısa notlar almak için küçük bir defter geziyi daha rahat hale getirir.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section quotes-section" id="alintilar">
+        <div class="section-heading quotes-heading">
+          <div>
+            <p class="eyebrow">Ruh katan alıntılar</p>
+            <h2>Geziye eşlik eden kısa sözler</h2>
+            <p>Bu bölümde sayfanın havasını güçlendiren kısa ve özgün sözler yer alır.</p>
+          </div>
+          <button class="ghost-btn quote-refresh-btn" id="refreshQuotesButton" type="button">Yeni Sözler Getir</button>
+        </div>
+        <div class="quotes-grid" id="quotesGrid"></div>
+      </section>
+
+      <section class="section" id="mekanlar">
+        <div class="section-heading">
+          <p class="eyebrow">Öne çıkan yerler</p>
+          <h2>Tarihi mekân kartları</h2>
+          <p>Her kartta kısa açıklama, konum butonu, sesli okuma, ziyaret notu ve favoriye ekleme bulunuyor.</p>
+        </div>
+        <div class="places-grid" id="placesGrid"></div>
+      </section>
+
+      <section class="section route-section" id="rota">
+        <div class="section-heading">
+          <p class="eyebrow">Ziyaret planı</p>
+          <h2>Hızlı rota önerisi</h2>
+          <p>Bu bölüm nasıl bir gezi istediğinizi sorup öneri üretir.</p>
+        </div>
+        <div class="route-box">
+          <div class="route-options">
+            <button class="route-option active" data-route="history">Tarih Meraklısı</button>
+            <button class="route-option" data-route="photo">Fotoğraf Rotası</button>
+            <button class="route-option" data-route="calm">Sakin Gezi</button>
+          </div>
+          <div class="route-result" id="routeResult"></div>
+        </div>
+      </section>
+
+      <section class="section map-section" id="harita">
+        <div class="section-heading">
+          <p class="eyebrow">Harita üzerinde keşif</p>
+          <h2>Mekânları haritada incele</h2>
+          <p>Mekânı seçip konumunu önizleyebilir, sonra tek dokunuşla haritada açabilirsiniz.</p>
+        </div>
+        <div class="map-layout">
+          <div class="map-list" id="mapList"></div>
+          <div class="map-panel">
+            <div class="map-panel-copy" id="mapPanelCopy"></div>
+            <div class="map-frame-wrap">
+              <iframe
+                id="mapFrame"
+                class="map-frame"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Çatalca harita görünümü"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section timeline-section" id="zaman-cizelgesi">
+        <div class="section-heading">
+          <p class="eyebrow">Zaman çizelgesi</p>
+          <h2>Dönemlere göre tarihi akış</h2>
+          <p>Bu alan mekânların hangi dönemlerle bağlantılı olduğunu daha kolay anlatır.</p>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </section>
+
+      
+      
+      
+      <section class="section stories-section" id="hikayeler">
+        <div class="section-heading">
+          <p class="eyebrow">Yerel hikâyeler</p>
+          <h2>Mekânlara ruh katan anlatılar</h2>
+          <p>Bu bölümde yerel efsaneler, sözlü anlatılar ve halk arasında dolaşan hikâyeler açık biçimde belirtilerek sunulur.</p>
+        </div>
+        <p class="section-warning">Buradaki metinlerde geçen gece sesleri, gizli tüneller ve ruh anlatıları; tarihî kesin bilgi değil, yerel söylence ve sözlü kültür öğesi olarak değerlendirilmelidir.</p>
+        <div class="stories-grid" id="storiesGrid"></div>
+      </section>
+
+
+
+
+      <section class="section quiz-section" id="yarisma">
+        <div class="section-heading">
+          <p class="eyebrow">Mini bilgi yarışması</p>
+          <h2>Kısa bilgi testi</h2>
+          <p>Ziyaretçi içerikleri gezdikten sonra küçük bir test ile öğrendiklerini pekiştirebilir.</p>
+        </div>
+        <form class="quiz-card" id="quizForm">
+          <div class="quiz-questions" id="quizQuestions"></div>
+          <div class="quiz-actions">
+            <button class="primary-btn" type="submit">Sonucu Göster</button>
+            <button class="ghost-btn" type="button" id="resetQuizButton">Yarışmayı Sıfırla</button>
+          </div>
+          <div class="quiz-result" id="quizResult">Tüm soruları cevaplayıp sonucu burada görebilirsin.</div>
+        </form>
+      </section>
+
+
+      <section class="section gallery-section" id="galeri">
+        <div class="section-heading">
+          <p class="eyebrow">Görsel anlatım</p>
+          <h2>fotoğraflar ile Çatalca...</h2>
+          <p>Şimdilik klasördeki mevcut görseller örnek olarak gösteriliyor. Sonradan hepsini istediğin fotoğraflarla değiştirebiliriz.</p>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </section>
+
+      <section class="section favorites-section" id="favoriler">
+        <div class="section-heading">
+          <p class="eyebrow">Kişisel gezi listesi</p>
+          <h2>Favori mekânlar</h2>
+          <p>İlginizi çeken mekânları kaydedip kendi rota fikrini oluşturabilirsiniz.</p>
+        </div>
+        <div class="favorites-layout">
+          <div class="favorite-panel">
+            <h3>Seçilen mekânlar</h3>
+            <p class="favorite-empty" id="favoriteEmpty">Henüz favori seçilmedi.</p>
+            <div class="favorite-list" id="favoriteList"></div>
+          </div>
+          <div class="favorite-panel highlight-panel">
+            <h3>Ne işe yarar?</h3>
+            <p>Özellikle okul projesi ya da gezi planı için ziyaretçi en ilginç bulduğu yerleri ayırıp daha sonra tekrar inceleyebilir.</p>
+            <button class="ghost-btn" id="clearFavoritesButton">Favorileri Temizle</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section transport-section" id="ulasim">
+        <div class="section-heading">
+          <p class="eyebrow">Yol bilgisi</p>
+          <h2>Ulaşım seçenekleri</h2>
+          <p>Sitede mekânın tarihi kadar oraya nasıl gidileceğini göstermek de çok değerli olur.</p>
+        </div>
+        <div class="transport-grid">
+          <article>
+            <h3>Toplu taşıma</h3>
+            <p>Otobüs, minibüs ya da yakın durak bilgileri burada verilir.</p>
+          </article>
+          <article>
+            <h3>Özel araç</h3>
+            <p>Yaklaşık yol süresi, park durumu ve ana yoldan erişim notları ile size pratiklik sağlar.</p>
+          </article>
+          <article>
+            <h3>Yürüme rotası</h3>
+            <p>Birbirine yakın mekânlar için yürüyerek keşif önerileri sunulur.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section visit-section" id="ziyaret">
+        <div class="section-heading">
+          <p class="eyebrow">Çevre notları</p>
+          <h2>Yakındaki duraklar</h2>
+          <p>Mekân gezisini çevredeki diğer alanlarla birleştirmek isteyenler için kısa bir ek bölüm.</p>
+        </div>
+        <div class="visit-grid">
+          <article>
+            <h3>Yakındaki duraklar</h3>
+            <p>Kafe, meydan, park ya da başka tarihi noktalarla geziyi daha keyifli hale getirebilirsiniz.</p>
+          </article>
+        </div>
+      </section>
+
+    </main>
+    <footer class="page-footer">
+      <p>Çatalca'nın Tarihi İzleri, doğrulanmış bilgi ve güçlü görsel anlatım üzerine kurulu bir statik web sitesi taslağıdır.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
